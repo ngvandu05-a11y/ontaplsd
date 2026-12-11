@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Ôn Tập Trắc Nghiệm Lịch Sử Đảng (Câu 130 - 215)</title>
+<title>Ôn Tập Trắc Nghiệm Lịch Sử Đảng (Câu 101 - 215)</title>
 <style>
   :root {
     --primary: #6699CC;
@@ -808,11 +808,11 @@
       <div class="brand-badge">LSĐ</div>
       <div class="title-box">
         <h1>Hệ Thống Ôn Tập Lịch Sử Đảng Cộng Sản Việt Nam</h1>
-        <p>Ngân hàng Câu 130 – 215 (86 câu) • Luyện tập, Thi thử, Thẻ ghi nhớ &amp; Lưu lịch sử</p>
+        <p>Ngân hàng Câu 101 – 215 (115 câu) • Luyện tập, Thi thử, Thẻ ghi nhớ &amp; Lưu lịch sử</p>
       </div>
     </div>
     <div class="stats-bar">
-      <div class="stat-pill" id="stat-progress">Tiến độ: 0 / 86</div>
+      <div class="stat-pill" id="stat-progress">Tiến độ: 0 / 115</div>
       <div class="stat-pill" id="stat-score">Đúng: 0 | Sai: 0</div>
       <div class="stat-pill timer-pill" id="stat-timer">⏱ 00:00</div>
     </div>
@@ -822,13 +822,13 @@
 <div class="mode-tabs-wrap">
   <div class="mode-tabs">
     <button class="tab-btn active" data-tab="practice" onclick="switchTab('practice', this)">
-      📘 Luyện tập chi tiết <span class="badge-count" id="tab-badge-practice">0/86</span>
+      📘 Luyện tập chi tiết <span class="badge-count" id="tab-badge-practice">0/115</span>
     </button>
     <button class="tab-btn" data-tab="exam" onclick="switchTab('exam', this)">
       ⏱ Thi thử tính giờ <span class="badge-count">Đề ngẫu nhiên</span>
     </button>
     <button class="tab-btn" data-tab="flashcard" onclick="switchTab('flashcard', this)">
-      🗂 Thẻ ghi nhớ (Flashcard) <span class="badge-count" id="tab-badge-fc">86</span>
+      🗂 Thẻ ghi nhớ (Flashcard) <span class="badge-count" id="tab-badge-fc">115</span>
     </button>
     <button class="tab-btn" data-tab="history" onclick="switchTab('history', this)">
       📊 Lịch sử &amp; Thống kê <span class="badge-count" id="tab-badge-history">0</span>
@@ -843,7 +843,7 @@
     <div class="toolbar">
       <div class="toolbar-row">
         <div class="btn-group">
-          <button class="ctrl-btn active" data-filter="all" onclick="setFilter('all', this)">Tất cả (86)</button>
+          <button class="ctrl-btn active" data-filter="all" onclick="setFilter('all', this)">Tất cả (115)</button>
           <button class="ctrl-btn" data-filter="unanswered" onclick="setFilter('unanswered', this)">Chưa làm</button>
           <button class="ctrl-btn" data-filter="wrong" onclick="setFilter('wrong', this)">Câu sai (<span id="cnt-wrong">0</span>)</button>
           <button class="ctrl-btn" data-filter="bookmarked" onclick="setFilter('bookmarked', this)">Đã đánh dấu (<span id="cnt-star">0</span>)</button>
@@ -851,6 +851,7 @@
         <div class="search-select-wrap">
           <select class="select-box" id="topic-select" onchange="renderQuiz()">
             <option value="all">Tất cả chuyên đề / giai đoạn</option>
+            <option value="1945-1954">Giai đoạn 1945 – 1954 (Câu 101 – 129)</option>
             <option value="1954-1975">Giai đoạn 1954 – 1975 (Câu 130 – 161)</option>
             <option value="1975-1986">Giai đoạn 1975 – 1986 (Câu 162 – 196)</option>
             <option value="1986-2021">Công cuộc Đổi mới 1986 – 2021 (Câu 197 – 215)</option>
@@ -864,7 +865,7 @@
           <button class="ctrl-btn" id="btn-show-ans" onclick="toggleShowAllAnswers(this)">👁 Hiện đáp án gợi ý</button>
           <button class="ctrl-btn" id="btn-shuffle-opts" onclick="toggleShuffleOptions(this)">🔀 Đảo thứ tự A/B/C/D</button>
           <button class="ctrl-btn" onclick="shuffleQuestions()">🎲 Xáo trộn câu hỏi</button>
-          <button class="ctrl-btn" onclick="restoreOrder()">🔢 Sắp xếp 130 → 215</button>
+          <button class="ctrl-btn" onclick="restoreOrder()">🔢 Sắp xếp 101 → 215</button>
         </div>
         <div class="btn-group">
           <button class="ctrl-btn btn-accent" onclick="savePracticeSnapshot()">💾 Lưu phiên vào lịch sử</button>
@@ -902,9 +903,10 @@
         <div class="setup-field">
           <label for="exam-source">Nguồn câu hỏi</label>
           <select id="exam-source">
-            <option value="all">Toàn bộ ngân hàng (86 câu)</option>
+            <option value="all">Toàn bộ ngân hàng (115 câu)</option>
             <option value="wrong">Chỉ ôn các câu từng làm sai</option>
             <option value="bookmarked">Chỉ các câu đã đánh dấu sao</option>
+            <option value="1945-1954">Giai đoạn 1945 – 1954 (29 câu)</option>
             <option value="1954-1975">Giai đoạn 1954 – 1975 (32 câu)</option>
             <option value="1975-1986">Giai đoạn 1975 – 1986 (35 câu)</option>
             <option value="1986-2021">Giai đoạn 1986 – 2021 (19 câu)</option>
@@ -916,7 +918,7 @@
             <option value="15">15 câu (Luyện nhanh)</option>
             <option value="30" selected>30 câu (Tiêu chuẩn)</option>
             <option value="50">50 câu (Tổng hợp)</option>
-            <option value="86">86 câu (Toàn bộ đề)</option>
+            <option value="115">115 câu (Toàn bộ đề)</option>
           </select>
         </div>
         <div class="setup-field">
@@ -963,7 +965,7 @@
     <div class="toolbar">
       <div class="toolbar-row">
         <div class="btn-group">
-          <button class="ctrl-btn active" id="fc-src-all" onclick="setFlashcardSource('all', this)">Tất cả (86)</button>
+          <button class="ctrl-btn active" id="fc-src-all" onclick="setFlashcardSource('all', this)">Tất cả (115)</button>
           <button class="ctrl-btn" id="fc-src-wrong" onclick="setFlashcardSource('wrong', this)">Câu làm sai (<span id="fc-cnt-wrong">0</span>)</button>
           <button class="ctrl-btn" id="fc-src-star" onclick="setFlashcardSource('bookmarked', this)">Đã đánh dấu (<span id="fc-cnt-star">0</span>)</button>
         </div>
@@ -1013,8 +1015,37 @@
 
 <script>
 const RAW_QUESTIONS = [
-  {"id": 130, "q": "Hội nghị Trung ương nào của Đảng đã xác định đế quốc Mỹ là kẻ thù chính của nhân dân Việt Nam?", "opts": ["Hội nghị Trung ương 6 (7/1954)", "Hội nghị Trung ương 7 (3/1955).", "Hội nghị Trung ương 8 (8/1955)", "Hội nghị Trung ương 9 mở rộng (4/1956)"], "ans": 0},
-  {"id": 131, "q": "Ai đã dự thảo Đề cương cách mạng Việt Nam ở miền Nam (8/1956)?", "opts": ["Hồ Chí Minh.", "Võ Nguyên Giáp.", "Trường Chinh.", "Lê Duẩn."], "ans": 3},
+  {"id": 101, "q": "Thực dân Pháp nổ súng xâm lược Việt Nam lần thứ hai vào thời gian nào?", "opts": ["Ngày 2/9/1945.", "Ngày 23/9/1945.", "Ngày 23/9/1946.", "Ngày 2/9/1946."], "ans": 1},
+  {"id": 102, "q": "Để giải quyết những khó khăn sau Cách mạng Tháng Tám năm 1945, Đảng đã ban hành Chỉ thị nào?", "opts": ["Kháng chiến kiến quốc.", "Nhật - Pháp bắn nhau và hành động của chúng ta.", "Đánh đổ thực dân Pháp và tay sai.", "Cải cách ruộng đất."], "ans": 0},
+  {"id": 103, "q": "Chỉ thị Kháng chiến kiến quốc được Ban chấp hành Trung ương Đảng ban hành vào thời gian nào?", "opts": ["Ngày 22/11/1945.", "Ngày 22/12/1945.", "Ngày 24/12/1945.", "Ngày 25/11/1945."], "ans": 3},
+  {"id": 104, "q": "'Đồng bào Nam bộ là dân nước Việt Nam. Sông có thể cạn, núi có thể mòn, song chân lý đó không bao giờ thay đổi'. Đoạn văn trên được trích trong bài viết nào của Chủ tịch Hồ Chí Minh?", "opts": ["'Gửi đồng bào Nam bộ' (26/9/1945).", "'Lời kêu gọi đồng bào Nam bộ' (29/10/1945).", "'Thư gửi đồng bào Nam bộ' (01/6/1946).", "'Thư gửi đồng bào Nam bộ, chiến sĩ ở tiền tuyến và Ủy ban hành chính Nam bộ' (10/3/1946)."], "ans": 2},
+  {"id": 105, "q": "'...Chúng ta thà hy sinh tất cả, chứ nhất định không chịu mất nước, nhất định không chịu làm nô lệ...' được trích trong văn kiện nào?", "opts": ["Lời kêu gọi toàn quốc kháng chiến (19/12/1946).", "Chỉ thị Toàn dân kháng chiến (12/12/1946).", "Chỉ thị Hòa để tiến (9/3/1946).", "Công việc khẩn cấp bây giờ (1946)."], "ans": 0},
+  {"id": 106, "q": "Phái đoàn Việt Nam Dân chủ Cộng hòa tham dự hội nghị Phôngtennơblô (Fontainebleau) do ai dẫn đầu?", "opts": ["Hồ Chí Minh.", "Phạm Văn Đồng.", "Trường Chinh.", "Võ Nguyên Giáp."], "ans": 1},
+  {"id": 107, "q": "'Độc lập về chính trị, nhân nhượng về kinh tế' là chủ trương Đảng đề ra trong Chỉ thị Kháng chiến kiến quốc (1945) nhằm đối phó với kẻ thù nào?", "opts": ["Pháp.", "Nhật.", "Anh.", "Tưởng Giới Thạch."], "ans": 0},
+  {"id": 108, "q": "Hiến pháp đầu tiên của Nhà nước Việt Nam Dân chủ Cộng hòa được thông qua vào thời gian nào?", "opts": ["Tháng 11/1945.", "Tháng 11/1946.", "Tháng 11/1947.", "Tháng 11/1948."], "ans": 1},
+  {"id": 109, "q": "Tháng 2/1946, Chủ tịch Hồ Chí Minh trao tặng đồng bào, nhân dân Nam Bộ danh hiệu gì?", "opts": ["Đất thép thành đồng.", "Thành đồng Tổ quốc.", "Quê hương Đồng Khởi.", "Anh hùng lao động."], "ans": 1},
+  {"id": 110, "q": "Khi thực dân Pháp và Tưởng Giới Thạch ký với nhau Hiệp ước Hoa - Pháp (28/2/1946) buộc Đảng ta phải đưa ra chủ trương gì?", "opts": ["Đánh quân đội Tưởng.", "Hòa với quân đội Tưởng.", "Đánh Pháp.", "Dàn hòa với Pháp."], "ans": 1},
+  {"id": 111, "q": "Văn bản nào đã được ký kết giữa Pháp và Tưởng buộc Đảng chủ trương tạm thời 'dàn hòa với Pháp'?", "opts": ["Tạm ước (14/9/1946).", "Hiệp định sơ bộ (6/3/1946).", "Hiệp ước Trùng Khánh (28/2/1946).", "Hiệp định Giơnevơ (21/7/1954)."], "ans": 2},
+  {"id": 112, "q": "Nhiệm vụ chính của cách mạng Việt Nam được Đảng xác định tại Đại hội đại biểu toàn quốc lần thứ II (2/1951) là gì?", "opts": ["Xóa bỏ tàn tích phong kiến.", "Làm cho dân cày có ruộng.", "Phát triển chế độ dân chủ nhân dân.", "Đấu tranh chống xâm lược, hoàn thành công cuộc giải phóng dân tộc."], "ans": 3},
+  {"id": 113, "q": "Hội nghị Ban Chấp hành Trung ương lần thứ 5 (11/1953) và Hội nghị toàn quốc của Đảng lần thứ 1 nêu chủ trương gì?", "opts": ["Tăng cường công tác chỉ đạo chiến tranh.", "Chuẩn bị cải cách ruộng đất.", "Giảm tô, thực hiện giảm tức và tiến hành cải cách ruộng đất.", "Tất cả các phương án đều sai."], "ans": 2},
+  {"id": 114, "q": "Trong Chỉ thị Kháng chiến kiến quốc (1945), Đảng xác định kẻ thù chính của nhân dân ta lúc này là ai?", "opts": ["Quân đội Anh.", "Quân đội Tưởng Giới Thạch.", "Thực dân Pháp xâm lược.", "Quân đội Mỹ."], "ans": 2},
+  {"id": 115, "q": "Đối tượng chính của cách mạng Việt Nam được Đảng xác định trong Chính cương của Đảng Lao Động Việt Nam (2/1951) là ai?", "opts": ["Địa chủ phong kiến và phong kiến phản động.", "Địa chủ phong kiến, thực dân Pháp và bọn can thiệp Mỹ.", "Chủ nghĩa đế quốc xâm lược, cụ thể là đế quốc Pháp và bọn can thiệp Mỹ.", "Phong kiến phản động và đế quốc Pháp."], "ans": 2},
+  {"id": 116, "q": "Trong Chỉ thị Kháng chiến kiến quốc (25/11/1945), Đảng đã đề ra khẩu hiệu nào?", "opts": ["Đánh đuổi đế quốc, thực dân.", "Đoàn kết nhất trí đánh đuổi kẻ thù.", "Dân tộc trên hết, Tổ quốc trên hết.", "Việt Nam độc lập."], "ans": 2},
+  {"id": 117, "q": "Trong Chính cương của Đảng Lao động Việt Nam (2/1951), Đảng xác định tính chất của xã hội Việt Nam là gì?", "opts": ["Thuộc địa nửa phong kiến.", "Thuộc địa.", "Dân chủ nhân dân, một phần thuộc địa và nửa phong kiến.", "Tất cả các phương án đều sai."], "ans": 2},
+  {"id": 118, "q": "Tại Đại hội đại biểu toàn quốc lần thứ II (2/1951), Đảng xác định động lực của cách mạng Việt Nam gồm những giai cấp, tầng lớp nào?", "opts": ["Công nhân, tiểu tư sản, trí thức.", "Công nhân, nông dân, lao động trí thức.", "Công nhân, nông dân, tiểu tư sản thành thị.", "Công nhân, nông dân, địa chủ yêu nước."], "ans": 1},
+  {"id": 119, "q": "Chiến thắng nào của quân và dân ta buộc thực dân Pháp phải ngồi vào bàn đàm phán tại Giơnevơ kết thúc chiến tranh ở Việt Nam?", "opts": ["Chiến dịch Biên Giới thu đông (1950).", "Chiến dịch Việt Bắc thu đông (1947).", "Chiến dịch Trần Hưng Đạo (1952).", "Chiến dịch Điện Biên Phủ (1954)."], "ans": 3},
+  {"id": 120, "q": "Đại hội đại biểu toàn quốc lần thứ II (2/1951) đã quyết định bầu ai làm Tổng Bí thư?", "opts": ["Nguyễn Ái Quốc.", "Trường Chinh.", "Lê Duẩn.", "Lê Hồng Phong."], "ans": 1},
+  {"id": 121, "q": "Tại Đại hội đại biểu toàn quốc lần thứ II (2/1951), Đảng đã đưa ra quyết định nào?", "opts": ["Đảng ra hoạt động công khai và lấy tên là Đảng Cộng sản Việt Nam.", "Đảng ra hoạt động công khai lấy tên là Đảng Cộng sản Đông Dương.", "Đảng ra hoạt động công khai lấy tên là Đảng Lao Động Việt Nam.", "Đảng tuyên bố tự ý giải tán."], "ans": 2},
+  {"id": 122, "q": "'Xã hội Việt Nam hiện nay có 3 tính chất: dân chủ nhân dân, một phần thuộc địa và nửa phong kiến' là nhận định được Đảng đề ra trong văn kiện nào?", "opts": ["Báo cáo 'Hoàn thành giải phóng dân tộc, phát triển dân chủ nhân dân, tiến tới chủ nghĩa xã hội'.", "Chính Cương của Đảng Lao động Việt Nam (2/1951).", "Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên chủ nghĩa xã hội (1991).", "Tổng kết Kháng chiến chống Pháp của Đảng Cộng Sản Việt Nam."], "ans": 1},
+  {"id": 123, "q": "Tại Đại hội đại biểu toàn quốc lần thứ II (2/1951), Đảng đã có quyết định gì?", "opts": ["Đặt cách mạng 3 nước trên bán đảo Đông Dương dưới sự lãnh đạo thống nhất của một Đảng.", "Do nhu cầu kháng chiến, giai cấp công nhân mỗi nước Việt Nam, Lào, Campuchia cần có một Đảng riêng.", "Thành lập Liên bang Đông Dương.", "Tất cả các phương án đều sai."], "ans": 1},
+  {"id": 124, "q": "Phái đoàn của Việt Nam tham dự Hội nghị Giơnevơ (1954) do ai làm trưởng đoàn?", "opts": ["Phạm Văn Đồng.", "Võ Nguyên Giáp.", "Trường Chinh.", "Hồ Chí Minh."], "ans": 0},
+  {"id": 125, "q": "Nhằm đẩy mạnh thực hiện khẩu hiệu 'người cày có ruộng' tháng 11/1953, Hội nghị Ban Chấp hành Trung ương lần thứ V đã thông qua:", "opts": ["Cương lĩnh ruộng đất.", "Chỉ thị giảm tô, giảm tức.", "Chính sách cải cách ruộng đất.", "Chính sách khoán sản phẩm trong nông nghiệp."], "ans": 0},
+  {"id": 126, "q": "'... vừa tiêu hao lực lượng địch, vừa xây dựng phát triển lực lượng ta...' là nội dung của đường lối nào?", "opts": ["Dựa vào sức mình là chính.", "Kháng chiến lâu dài.", "Kháng chiến toàn diện.", "Kháng chiến toàn dân."], "ans": 1},
+  {"id": 127, "q": "Trên cơ sở theo dõi tình hình địch ở Điện Biên Phủ, Đại tướng Võ Nguyên Giáp đã quyết định thay đổi kế hoạch để thực hiện phương châm:", "opts": ["Đánh nhanh, thắng nhanh.", "Chắc thắng mới đánh, không chắc không đánh.", "Đánh chắc, tiến chắc.", "Cơ động, chủ động, linh hoạt."], "ans": 2},
+  {"id": 128, "q": "Thắng lợi nào sau đây được ghi vào lịch sử dân tộc ta như một Bạch Đằng, một Chi Lăng hay một Đống Đa trong thế kỷ XX và đi vào lịch sử thế giới như một chiến công hiển hách, một sự kiện đánh dấu sự sụp đổ hoàn toàn của chủ nghĩa thực dân cũ?", "opts": ["Thắng lợi của cuộc Tổng khởi nghĩa Tháng Tám năm 1945.", "Thắng lợi của thời kỳ đấu tranh bảo vệ chính quyền cách mạng 1945-1946.", "Chiến thắng Điện Biên Phủ 1954.", "Thắng lợi của cuộc kháng chiến chống Mỹ, cứu nước."], "ans": 2},
+  {"id": 129, "q": "Đặc điểm cơ bản của cách mạng Việt Nam trong thời kỳ 1954-1975 là:", "opts": ["Đất nước bị chia cắt làm hai miền với hai chế độ chính trị - xã hội khác nhau.", "Miền Bắc tiến hành cuộc cách mạng xã hội chủ nghĩa, miền Nam tiếp tục thực hiện cuộc cách mạng dân tộc dân chủ nhân dân.", "Đảng lãnh đạo tiến hành đồng thời hai chiến lược cách mạng trên cả nước.", "Bao gồm tất cả các đáp án."], "ans": 2},
+  {"id": 130, "q": "Hội nghị Trung ương nào của Đảng đã xác định đế quốc Mỹ là kẻ thù chính của nhân dân Việt Nam?", "opts": ["Hội nghị Trung ương 6 (7/1954)", "Hội nghị Trung ương 7 (3/1955).", "Hội nghị Trung ương 8 (8/1955)", "Hội nghị Trung ương 9 mở rộng (4/1956)"], "ans": 1},
+  {"id": 131, "q": "Ai đã dự thảo Đề cương cách mạng Việt Nam ở miền Nam (8/1956)?", "opts": ["Hồ Chí Minh.", "Võ Nguyên Giáp.", "Trường Chinh.", "Lê Duẩn."], "ans": 2},
   {"id": 132, "q": "Đặc điểm cơ bản của cách mạng Việt Nam trong thời kỳ 1954-1975 là:", "opts": ["Đất nước bị chia cắt làm hai miền với hai chế độ chính trị - xã hội khác nhau.", "Miền Bắc tiến hành cuộc cách mạng xã hội chủ nghĩa, miền Nam tiếp tục thực hiện cuộc cách mạng dân tộc dân chủ nhân dân.", "Đảng lãnh đạo tiến hành đồng thời hai chiến lược cách mạng trên cả nước.", "Bao gồm tất cả các đáp án."], "ans": 3},
   {"id": 133, "q": "Nghị quyết Hội nghị Trung ương Đảng lần thứ 15 (khóa II - 01/1959) xác định con đường duy nhất của cách mạng miền Nam là:", "opts": ["Đẩy mạnh đấu tranh chính trị.", "Đẩy mạnh đấu tranh vũ trang.", "Sử dụng bạo lực cách mạng: kết hợp đấu tranh chính trị với đấu tranh vũ trang.", "Kết hợp đánh lớn, đánh vừa, đánh nhỏ."], "ans": 2},
   {"id": 134, "q": "Ý nghĩa to lớn của Hội nghị Trung ương 15 (mở rộng) tháng 01/1959 đối với cách mạng nước ta là:", "opts": ["Mở đường cho cách mạng cả nước tiến lên chủ nghĩa xã hội.", "Mở đường cho cách mạng miền Nam tiến lên.", "Mở đường cho thời kỳ công nghiệp hoá ở miền Bắc.", "Mở đường cho từ đấu tranh chính trị sang đấu tranh vũ trang trên phạm vi cả nước."], "ans": 1},
@@ -1033,7 +1064,7 @@ const RAW_QUESTIONS = [
   {"id": 147, "q": "Trận 'Điện Biên Phủ trên không' là chiến thắng oanh liệt của quân và dân miền Bắc diễn ra ở đâu?", "opts": ["Lai Châu.", "Quảng Trị.", "Hà Nội.", "Đà Nẵng."], "ans": 2},
   {"id": 148, "q": "Từ chiến dịch nào, Bộ Chính trị Trung ương Đảng chủ trương giải phóng hoàn toàn miền Nam ngay trong năm 1975?", "opts": ["Chiến dịch Tây Nguyên.", "Chiến dịch Huế - Đà Nẵng.", "Chiến dịch Hồ Chí Minh.", "Chiến dịch Phước Long."], "ans": 0},
   {"id": 149, "q": "Từ thắng lợi của chiến dịch nào, Bộ Chính trị Trung ương Đảng đề ra quyết tâm giải phóng hoàn toàn miền Nam trước tháng 5/1975?", "opts": ["Thắng lợi của Chiến dịch Tây Nguyên.", "Thắng lợi của Chiến dịch Huế - Đà Nẵng.", "Thắng lợi của Chiến dịch Hồ Chí Minh.", "Chiến dịch Phước Long."], "ans": 1},
-  {"id": 150, "q": "Cuộc tổng tiến công và nổi dậy năm 1975 diễn ra trong khoảng thời gian nào?", "opts": ["Từ 04/3/1975 đến 30/4/1975.", "Từ 10/3/1975 đến 1/5/1975.", "Từ 10/3/1975 đến 2/5/1975.", "Từ 04/3/1975 đến 2/5/1975."], "ans": 2},
+  {"id": 150, "q": "Cuộc tổng tiến công và nổi dậy năm 1975 diễn ra trong khoảng thời gian nào?", "opts": ["Từ 04/3/1975 đến 30/4/1975.", "Từ 10/3/1975 đến 1/5/1975.", "Từ 10/3/1975 đến 2/5/1975.", "Từ 04/3/1975 đến 2/5/1975."], "ans": 3},
   {"id": 151, "q": "Chọn nội dung đúng điền vào chỗ trống: Điều 1 của Hiệp định Paris về chấm dứt chiến tranh, lập lại hòa bình ở Việt Nam: 'Hoa Kỳ và các nước khác tôn trọng... toàn vẹn lãnh thổ của nước Việt Nam như Hiệp định Genève năm 1954 đã công nhận'", "opts": ["Độc lập, tự do, hạnh phúc.", "Tự chủ, thống nhất.", "Độc lập, chủ quyền, thống nhất.", "Độc lập, chủ quyền, hạnh phúc."], "ans": 2},
   {"id": 152, "q": "Thắng lợi của sự nghiệp chống Mỹ, cứu nước của nhân dân ta:", "opts": ["Mở đầu sự sụp đổ không thể tránh khỏi của chủ nghĩa thực dân cũ.", "Đánh dấu sự sụp đổ hoàn toàn của chủ nghĩa thực dân cũ.", "Mở đầu sự sụp đổ không thể tránh khỏi của chủ nghĩa thực dân mới.", "Bao gồm tất cả các đáp án."], "ans": 2},
   {"id": 153, "q": "Để cách mạng thắng lợi, chúng ta cần phải:", "opts": ["Xác định đúng phương hướng và mục tiêu chiến lược.", "Xác định đúng phương hướng và mục tiêu cụ thể cho từng thời kỳ.", "Xác định hình thức và biện pháp để thực hiện phương hướng và mục tiêu đã định.", "Bao gồm tất cả các đáp án."], "ans": 3},
@@ -1043,8 +1074,8 @@ const RAW_QUESTIONS = [
   {"id": 157, "q": "Dựa trên cơ sở nào để Đại hội lần thứ III của Đảng đề ra và chỉ đạo thực hiện kế hoạch 5 năm lần thứ nhất (1961-1965)?", "opts": ["Miền Bắc có kinh tế - xã hội phát triển vượt bậc (1958-1960).", "Miền Bắc đã hoàn thành kế hoạch 3 năm cải tạo xã hội chủ nghĩa (1958-1960).", "Miền Bắc đã hoàn thành cải cách ruộng đất (1955-1957).", "Miền Bắc trở thành căn cứ địa và hậu phương cách mạng cả nước."], "ans": 1},
   {"id": 158, "q": "Với thắng lợi nào sau đây, nhân dân ta góp phần trong việc làm tan rã chủ nghĩa thực dân cũ, tạo ra bước nhảy trong cuộc đấu tranh của các dân tộc bị áp bức chống chủ nghĩa thực dân?", "opts": ["Thắng lợi của Cách mạng Tháng Tám năm 1945 giành độc lập dân tộc.", "Thắng lợi của 9 năm chống thực dân Pháp xâm lược lần thứ hai.", "Thắng lợi của cuộc kháng chiến chống Mỹ, cứu nước.", "Thắng lợi của sự nghiệp đổi mới và từng bước quá độ lên chủ nghĩa xã hội."], "ans": 1},
   {"id": 159, "q": "Với thắng lợi nào sau đây, cách mạng nước ta đã kết thúc cuộc cách mạng dân tộc dân chủ nhân dân trên phạm vi cả nước, mở ra giai đoạn cả nước độc lập và thống nhất, làm theo định hướng xã hội chủ nghĩa?", "opts": ["Thắng lợi của Cách mạng Tháng Tám năm 1945.", "Thắng lợi của 9 năm chống thực dân Pháp xâm lược lần thứ hai.", "Thắng lợi của cuộc kháng chiến chống Mỹ, cứu nước.", "Thắng lợi của sự nghiệp đổi mới và từng bước quá độ lên chủ nghĩa xã hội."], "ans": 2},
-  {"id": 160, "q": "Trong các thắng lợi sau đây, thắng lợi nào thể hiện sức mạnh của ý chí, của tinh thần độc lập dân tộc, đồng thời là sức mạnh của chủ nghĩa xã hội?", "opts": ["Thắng lợi của Cách mạng Tháng Tám năm 1945.", "Thắng lợi của 9 năm chống thực dân Pháp xâm lược lần thứ hai.", "Thắng lợi của cuộc kháng chiến chống Mỹ, cứu nước.", "Thắng lợi của sự nghiệp đổi mới và từng bước quá độ lên chủ nghĩa xã hội."], "ans": 3},
-  {"id": 161, "q": "Trong các bài học sau đây, bài học nào là bài học xuyên suốt trong quá trình cách mạng nước ta?", "opts": ["Nắm vững ngọn cờ độc lập dân tộc và chủ nghĩa xã hội.", "Không ngừng củng cố và tăng cường sức mạnh toàn dân. Kết hợp sức mạnh dân tộc với sức mạnh thời đại.", "Sự lãnh đạo đúng đắn của Đảng là nhân tố quan trọng hàng đầu quyết định mọi thắng lợi của cách mạng.", "Bao gồm tất cả các đáp án."], "ans": 0},
+  {"id": 160, "q": "Trong các thắng lợi sau đây, thắng lợi nào thể hiện sức mạnh của ý chí, của tinh thần độc lập dân tộc, đồng thời là sức mạnh của chủ nghĩa xã hội?", "opts": ["Thắng lợi của Cách mạng Tháng Tám năm 1945.", "Thắng lợi của 9 năm chống thực dân Pháp xâm lược lần thứ hai.", "Thắng lợi của cuộc kháng chiến chống Mỹ, cứu nước.", "Thắng lợi của sự nghiệp đổi mới và từng bước quá độ lên chủ nghĩa xã hội."], "ans": 2},
+  {"id": 161, "q": "Trong các bài học sau đây, bài học nào là bài học xuyên suốt trong quá trình cách mạng nước ta?", "opts": ["Nắm vững ngọn cờ độc lập dân tộc và chủ nghĩa xã hội.", "Không ngừng củng cố và tăng cường sức mạnh toàn dân. Kết hợp sức mạnh dân tộc với sức mạnh thời đại.", "Sự lãnh đạo đúng đắn của Đảng là nhân tố quan trọng hàng đầu quyết định mọi thắng lợi của cách mạng.", "Bao gồm tất cả các đáp án."], "ans": 3},
   {"id": 162, "q": "Quốc hội nước Việt Nam thống nhất đã bầu ai làm Chủ tịch nước?", "opts": ["Tôn Đức Thắng.", "Nguyễn Lương Bằng.", "Nguyễn Hữu Thọ.", "Trường Chinh."], "ans": 0},
   {"id": 163, "q": "Tại kỳ họp thứ nhất Quốc hội nước Việt Nam thống nhất đã bầu ai làm Thủ tướng Chính phủ?", "opts": ["Phạm Văn Đồng.", "Tôn Đức Thắng.", "Võ Nguyên Giáp.", "Trường Chinh."], "ans": 0},
   {"id": 164, "q": "Cách mạng xã hội chủ nghĩa được tiến hành trên phạm vi cả nước kể từ khi nào?", "opts": ["Tháng 4/1975.", "Tháng 12/1960.", "Tháng 5/1954.", "Tháng 12/1986."], "ans": 0},
@@ -1087,7 +1118,7 @@ const RAW_QUESTIONS = [
   {"id": 201, "q": "Đường lối đổi mới của Đại hội lần thứ VI với phương châm:", "opts": ["Nhìn thẳng vào sự thật, đánh giá đúng sự thật, nói rõ sự thật.", "Giải quyết đúng mối quan hệ giữa công nghiệp và nông nghiệp.", "Giải quyết đúng mối quan hệ giữa công nghiệp và thương nghiệp.", "Xác định đúng vai trò của nông nghiệp là mặt trận hàng đầu."], "ans": 0},
   {"id": 202, "q": "Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên chủ nghĩa xã hội ở nước ta được thông qua tại Đại hội đại biểu Đảng toàn quốc lần thứ mấy?", "opts": ["Đại hội đại biểu Đảng toàn quốc lần thứ V (3/1982).", "Đại hội đại biểu Đảng toàn quốc lần thứ VI (12/1986).", "Đại hội đại biểu Đảng toàn quốc lần thứ VII (6/1991).", "Đại hội đại biểu Đảng toàn quốc lần thứ VIII (6/1996)."], "ans": 2},
   {"id": 203, "q": "'Đảng lấy chủ nghĩa Mác - Lênin và tư tưởng Hồ Chí Minh làm nền tảng tư tưởng và kim chỉ nam cho hành động' được nêu tại Đại hội đại biểu Đảng toàn quốc lần thứ mấy?", "opts": ["Đại hội đại biểu Đảng toàn quốc lần thứ VI (12/1986).", "Đại hội đại biểu Đảng toàn quốc lần thứ VII (6/1991).", "Đại hội đại biểu Đảng toàn quốc lần thứ VIII (6/1996).", "Đại hội đại biểu Đảng toàn quốc lần thứ IX (4/2001)."], "ans": 1},
-  {"id": 204, "q": "Đại hội đại biểu Đảng toàn quốc lần thứ VII (6/1991) xác định bản chất của việc đổi mới và kiện toàn hệ thống chính trị ở nước ta là:", "opts": ["Xây dựng Nhà nước pháp quyền theo định hướng xã hội chủ nghĩa.", "Cải cách hành chính, mở rộng quan hệ đối ngoại.", "Xây dựng nền dân chủ xã hội chủ nghĩa.", "Phân định rõ và thực hiện đúng cơ chế: Đảng lãnh đạo, Nhà nước quản lý, nhân dân làm chủ."], "ans": 0},
+  {"id": 204, "q": "Đại hội đại biểu Đảng toàn quốc lần thứ VII (6/1991) xác định bản chất của việc đổi mới và kiện toàn hệ thống chính trị ở nước ta là:", "opts": ["Xây dựng Nhà nước pháp quyền theo định hướng xã hội chủ nghĩa.", "Cải cách hành chính, mở rộng quan hệ đối ngoại.", "Xây dựng nền dân chủ xã hội chủ nghĩa.", "Phân định rõ và thực hiện đúng cơ chế: Đảng lãnh đạo, Nhà nước quản lý, nhân dân làm chủ."], "ans": 3},
   {"id": 205, "q": "'Nước ta ra khỏi khủng hoảng kinh tế - xã hội nhưng một số mặt còn chưa vững chắc'. Nhận định trên được nêu lên tại Đại hội đại biểu Đảng toàn quốc lần thứ mấy?", "opts": ["Đại hội đại biểu Đảng toàn quốc lần thứ VI (12/1986).", "Đại hội đại biểu Đảng toàn quốc lần thứ VII (6/1991).", "Đại hội đại biểu Đảng toàn quốc lần thứ VIII (6/1996).", "Đại hội đại biểu Đảng toàn quốc lần thứ IX (4/2001)."], "ans": 2},
   {"id": 206, "q": "Đại hội đại biểu Đảng toàn quốc lần thứ VIII xác định sự nghiệp CNH, HĐH sẽ cơ bản hoàn thành vào năm nào?", "opts": ["Năm 2010.", "Năm 2015.", "Năm 2020.", "Năm 2030."], "ans": 2},
   {"id": 207, "q": "Những tiền đề và điều kiện thuận lợi để cách mạng nước ta chuyển sang thời kỳ mới, đẩy mạnh công nghiệp hóa, hiện đại hóa đất nước:", "opts": ["Nhân dân ta đã tạo nên những thành tựu đổi mới kinh tế quan trọng.", "Ổn định chính trị được giữ vững. Quan hệ kinh tế đối ngoại được mở rộng.", "Cơ sở hạ tầng về kinh tế - xã hội có bước phát triển quan trọng.", "Bao gồm tất cả các đáp án."], "ans": 3},
@@ -1103,11 +1134,11 @@ const RAW_QUESTIONS = [
 
 const LETTERS = ['A', 'B', 'C', 'D'];
 const STORAGE_KEYS = {
-  ANSWERS: 'lsd_130_215_ans',
-  BOOKMARKS: 'lsd_130_215_bookmarks',
-  NOTES: 'lsd_130_215_notes',
-  HISTORY: 'lsd_130_215_history_v2',
-  FC_MASTERED: 'lsd_130_215_fc_mastered'
+  ANSWERS: 'lsd_101_215_ans',
+  BOOKMARKS: 'lsd_101_215_bookmarks',
+  NOTES: 'lsd_101_215_notes',
+  HISTORY: 'lsd_101_215_history_v2',
+  FC_MASTERED: 'lsd_101_215_fc_mastered'
 };
 
 let questions = [...RAW_QUESTIONS];
@@ -1133,6 +1164,7 @@ setInterval(() => {
 }, 1000);
 
 function getTopicById(id) {
+  if (id <= 129) return { code: '1945-1954', label: '1945 – 1954' };
   if (id <= 161) return { code: '1954-1975', label: '1954 – 1975' };
   if (id <= 196) return { code: '1975-1986', label: '1975 – 1986' };
   return { code: '1986-2021', label: '1986 – 2021' };
@@ -1380,7 +1412,7 @@ function startMockExam() {
   let pool = RAW_QUESTIONS.filter(q => {
     if (src === 'wrong') return userAnswers[q.id] !== undefined && userAnswers[q.id] !== q.ans;
     if (src === 'bookmarked') return !!bookmarks[q.id];
-    if (src === '1954-1975' || src === '1975-1986' || src === '1986-2021') {
+    if (src === '1945-1954' || src === '1954-1975' || src === '1975-1986' || src === '1986-2021') {
       return getTopicById(q.id).code === src;
     }
     return true;
@@ -1741,7 +1773,7 @@ function renderHistory() {
     </div>
     <div class="kpi-card">
       <div class="kpi-label">Số thẻ Flashcard đã thuộc</div>
-      <div class="kpi-val">${masteredCnt} / 86</div>
+      <div class="kpi-val">${masteredCnt} / ${RAW_QUESTIONS.length}</div>
     </div>
   `;
 
@@ -1837,7 +1869,7 @@ function exportBackupJSON() {
   const url = URL.createObjectURL(blob);
   const a = document.createElement('a');
   a.href = url;
-  a.download = `lich-su-on-tap-lsd-130-215.json`;
+  a.download = `lich-su-on-tap-lsd-101-215.json`;
   a.click();
   URL.revokeObjectURL(url);
 }
